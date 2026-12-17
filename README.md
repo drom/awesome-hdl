@@ -132,7 +132,7 @@ A curated list of amazingly awesome hardware description language projects.
 * [XLS](https://google.github.io/xls/) - 2020, HLS toolchain from Google
 * [hector](https://github.com/pku-liang/Hector) - 2022, An open-source hardware synthesis framework using MLIR
 * [Holoso](https://github.com/Zubax/holoso) - 2026+, high-level synthesis of portable Verilog from idiomatic Python for numerical/DSP applications
-* * [SiliconPilot](https://github.com/nazeeh111/SILICONPILOT) - 2026, compiles small neural classifiers into fixed-point Verilog with recorded ECP5 synthesis results
+* [SiliconPilot](https://github.com/nazeeh111/SILICONPILOT) - 2026, compiles small neural classifiers into fixed-point Verilog with recorded ECP5 synthesis results
 
 
 ## Other HDL languages
