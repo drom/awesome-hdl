@@ -169,6 +169,7 @@ A curated list of amazingly awesome hardware description language projects.
 * [netlistsvg](https://github.com/nturley/netlistsvg) - Javascript schematic visualizer
 * [sphinx-hwt](https://github.com/Nic30/sphinx-hwt) - Plugin for sphinx documentation generator which adds schematic into html documentation.
 * [Visual Debug](https://redwoodeda.com/viz) - Custom simulation visualization framework, available within the [Makerchip.com](https://makerchip.com) IDE.
+* [rtl2fsm](https://github.com/GiuseppeDiGuglielmo/rtl2fsm) - Draws the state machines of a Verilog design as TikZ, Graphviz or Mermaid diagrams, using Yosys
 
 
 ## HDL parsers
