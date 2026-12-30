@@ -21,6 +21,8 @@ A curated list of amazingly awesome hardware description language projects.
    * VHDL
       * [nvc](https://github.com/nickg/nvc) - GPLv3 VHDL compiler and simulator, IEEE 1076-2002, written in C
       * [GHDL](https://github.com/ghdl/ghdl) - VHDL compiler and simulator, IEEE 1076-2002, written in ADA
+   * VHDL and Verilog
+      * [lvdSim](https://github.com/giorgiodelmondo/lvdSim) - GPLv3 simulator with GUI (waveforms, debugger, Tcl console) for Windows and Linux, based on a fork of nvc
    * chisel/firrtl
       * [essent](https://github.com/ucsc-vama/essent) - firrtl to optimized C++ transpiler
       * [treadle](https://github.com/chipsalliance/treadle) - firrtl simulator written in Scala
