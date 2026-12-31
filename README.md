@@ -189,6 +189,7 @@ A curated list of amazingly awesome hardware description language projects.
 * [osvvm](https://github.com/OSVVM/OsvvmLibraries) -  A VHDL verification framework, verification utility library, verification component library, and a simulator independent scripting flow
 * [uvvm](https://github.com/UVVM/UVVM) - A free and Open Source Methodology and Library for VHDL verification of FPGA and ASIC.
 * [crave](https://github.com/antmicro/crave) - Constrained random stimuli generation for C++ and SystemC (AntMicro's fork of [crave](https://github.com/agra-uni-bremen/crave))
+* [verilator5-ci-lite](https://github.com/bikabun09/verilator5-ci-lite) - MIT-licensed Verilator 5 + cocotb CI starter with APB3 smoke tests, a zero-warning lint gate, and a C++ throughput benchmark
 
 ## Other Design Automation tools
 
