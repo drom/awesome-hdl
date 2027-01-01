@@ -15,3 +15,4 @@
 * [TNoC](https://github.com/taichi-ishitani/tnoc) - Network on Chip router written in SystemVerilog
 * [Awesome Open Hardware Verification](https://github.com/ben-marshall/awesome-open-hardware-verification/) - A list of open source tools and frameworks for hardware verification.
 * [Quokka](https://github.com/EvgenyMuryshkin/qusoc) - RISC-V and SoC written in C#, translates to Verilog and VHDL
+* [fpgacapZero](https://github.com/lcapossio/fpgacapZero) - Verilog and VHDL, vendor-agnostic FPGA debug cores: logic analyzer, virtual I/O, JTAG-to-AXI bridge, with a Python/web host and an MCP server
